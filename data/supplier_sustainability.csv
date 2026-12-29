@@ -1,0 +1,17 @@
+supplier_id,supplier_name,reporting_period,supplier_esg_score,sustainable_sourcing_percentage,supplier_compliance_rate,supplier_carbon_emissions,renewable_energy_percentage,environmental_performance_score,supplier_risk_level,country,certification_status
+SUP-01,GreenSteel Corp,2025-Q3,82.0,77.0,88.0,215.0,67.0,83.0,Low,Germany,ISO 14001
+SUP-02,EcoPack Ltd,2025-Q3,83.0,77.0,88.0,215.0,67.0,83.0,Low,UK,ISO 14001
+SUP-03,VoltGrid Energy,2025-Q3,70.0,63.0,74.0,250.0,53.0,69.0,Medium,USA,EcoVadis Gold
+SUP-04,TransLogix,2025-Q3,52.0,47.0,58.0,290.0,37.0,53.0,High,India,Pending
+SUP-05,CleanChem,2025-Q3,69.0,63.0,74.0,250.0,53.0,69.0,Medium,Japan,ISO 14001
+SUP-06,Solaris Parts,2025-Q3,84.0,77.0,88.0,215.0,67.0,83.0,Low,USA,EcoVadis Silver
+SUP-07,MetalWorks Co,2025-Q3,52.0,47.0,58.0,290.0,37.0,53.0,High,China,Pending
+SUP-08,BioFiber Inc,2025-Q3,83.0,77.0,88.0,215.0,67.0,83.0,Low,Canada,FSC Certified
+SUP-01,GreenSteel Corp,2025-Q4,84.0,79.5,89.5,205.0,70.0,85.0,Low,Germany,ISO 14001
+SUP-02,EcoPack Ltd,2025-Q4,85.0,79.5,89.5,205.0,70.0,85.0,Low,UK,ISO 14001
+SUP-03,VoltGrid Energy,2025-Q4,72.0,65.5,75.5,240.0,56.0,71.0,Medium,USA,EcoVadis Gold
+SUP-04,TransLogix,2025-Q4,54.0,49.5,59.5,280.0,40.0,55.0,High,India,Pending
+SUP-05,CleanChem,2025-Q4,71.0,65.5,75.5,240.0,56.0,71.0,Medium,Japan,ISO 14001
+SUP-06,Solaris Parts,2025-Q4,86.0,79.5,89.5,205.0,70.0,85.0,Low,USA,EcoVadis Silver
+SUP-07,MetalWorks Co,2025-Q4,54.0,49.5,59.5,280.0,40.0,55.0,High,China,Pending
+SUP-08,BioFiber Inc,2025-Q4,85.0,79.5,89.5,205.0,70.0,85.0,Low,Canada,FSC Certified
